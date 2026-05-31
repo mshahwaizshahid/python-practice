@@ -1,0 +1,3 @@
+My Name is Shahwaiz 
+I am learning File I/O in python,
+I will be a data scienticst one day INSHALLAH

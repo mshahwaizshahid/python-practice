@@ -1,0 +1,2 @@
+I am going to make copy of my this.txt file using file I/O in Python
+and I am enjoying it 
